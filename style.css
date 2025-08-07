@@ -1,0 +1,41 @@
+button{
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #104b13; /* Darker green on hover */
+}
+.task{
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+    list-style-type: none;
+ 
+}
+#task-list li {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  gap: 8px; /* odstęp między tekstem a przyciskami */
+}
+#task-list li > span {
+  flex: 1; /* tekst zadania zajmuje dostępne miejsce */
+}
+#task-input {
+    width: 300px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
